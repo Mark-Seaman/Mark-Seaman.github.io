@@ -1,12 +1,16 @@
 /* Portraits of the Faithful — Gallery Styles */
 
 :root {
-    --ink: #2b2a28;
-    --muted: #6f6a63;
-    --accent: #8a6d3b;
-    --bg: #fbfaf7;
+    --ink: #1e2d3b;        /* deep navy text */
+    --muted: #5a6e78;      /* slate blue-gray */
+    --accent: #2e6f6a;     /* evergreen teal: links, quotes */
+    --blue: #2c5d8f;       /* lake blue: titles, headings */
+    --green: #6f9a6b;      /* sage: small highlights */
+    --bg: #f5f8f7;         /* misty off-white */
     --card: #ffffff;
-    --line: #e6e1d8;
+    --line: #d6e2e0;       /* soft blue-green rule */
+    --photo-a: #d5e5ec;    /* placeholder gradient, sky */
+    --photo-b: #a8c7bd;    /* placeholder gradient, sage */
     --max: 960px;
 }
 
@@ -24,12 +28,12 @@ a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
 /* ---- Navigation ---- */
-nav { border-bottom: 1px solid var(--line); background: var(--bg); }
+nav { border-bottom: 3px solid var(--green); background: var(--bg); }
 nav .inner {
     max-width: var(--max); margin: 0 auto; padding: 18px 20px;
     display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px;
 }
-nav .title { font-size: 1.2rem; color: var(--ink); letter-spacing: 0.02em; }
+nav .title { font-size: 1.2rem; color: var(--blue); letter-spacing: 0.02em; }
 nav ul { list-style: none; display: flex; gap: 24px; flex-wrap: wrap; }
 nav ul a { color: var(--muted); font-size: 0.95rem; }
 nav ul a.current { color: var(--ink); }
@@ -39,10 +43,10 @@ main { max-width: var(--max); margin: 0 auto; padding: 48px 20px 64px; }
 .narrow { max-width: 680px; margin: 0 auto; }
 
 .hero { text-align: center; padding: 24px 0 40px; }
-.hero h1 { font-size: 2.4rem; font-weight: normal; }
+.hero h1 { font-size: 2.4rem; font-weight: normal; color: var(--blue); }
 .hero .theme { font-style: italic; color: var(--muted); font-size: 1.2rem; margin-top: 8px; }
 
-h2 { font-weight: normal; font-size: 1.6rem; margin: 40px 0 12px; }
+h2 { font-weight: normal; font-size: 1.6rem; margin: 40px 0 12px; color: var(--blue); }
 p { margin-bottom: 18px; }
 
 /* ---- Gallery grid ---- */
@@ -52,7 +56,7 @@ p { margin-bottom: 18px; }
 }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; color: var(--ink); }
 .card:hover { text-decoration: none; box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
-.card .photo { aspect-ratio: 3 / 4; background: linear-gradient(160deg, #e9e3d8, #cfc4b2); display: flex; align-items: center; justify-content: center; color: var(--muted); font-style: italic; }
+.card .photo { aspect-ratio: 3 / 4; background: linear-gradient(160deg, var(--photo-a), var(--photo-b)); display: flex; align-items: center; justify-content: center; color: var(--muted); font-style: italic; }
 .card .body { padding: 16px 18px 20px; }
 .card .name { font-size: 1.15rem; }
 .card .place { color: var(--muted); font-size: 0.9rem; }
@@ -63,12 +67,12 @@ p { margin-bottom: 18px; }
 /* ---- Portrait page ---- */
 .back { font-size: 0.9rem; }
 .portrait-header { display: grid; grid-template-columns: 300px 1fr; gap: 36px; align-items: end; margin: 20px 0 36px; }
-.portrait-header .photo { aspect-ratio: 3 / 4; border-radius: 6px; background: linear-gradient(160deg, #e9e3d8, #cfc4b2); }
-.portrait-header h1 { font-weight: normal; font-size: 2.2rem; line-height: 1.2; }
+.portrait-header .photo { aspect-ratio: 3 / 4; border-radius: 6px; background: linear-gradient(160deg, var(--photo-a), var(--photo-b)); }
+.portrait-header h1 { font-weight: normal; font-size: 2.2rem; line-height: 1.2; color: var(--blue); }
 .portrait-header .place { color: var(--muted); }
 .portrait-header .phrase { font-style: italic; font-size: 1.2rem; margin-top: 12px; }
 
-.glance { border: 1px solid var(--line); border-radius: 6px; padding: 16px 20px; margin-bottom: 32px; background: var(--card); }
+.glance { border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 6px; padding: 16px 20px; margin-bottom: 32px; background: var(--card); }
 .glance ul { list-style: none; }
 .glance li { padding: 4px 0; }
 
