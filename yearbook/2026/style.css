@@ -1,0 +1,144 @@
+:root {
+  --navy: #1f2e4d;
+  --cream: #faf7f2;
+  --white: #ffffff;
+  --gold: #b8955a;
+  --ink: #2b2b2b;
+  --muted: #6b6b6b;
+  --radius: 14px;
+  --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --sans: "Lato", "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.7;
+}
+
+a { color: var(--navy); }
+
+header.site {
+  background: var(--navy);
+  color: var(--white);
+  padding: 0.9rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+header.site .brand {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  color: var(--white);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+
+header.site nav a {
+  color: var(--white);
+  text-decoration: none;
+  margin-left: 1rem;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+header.site nav a:hover { opacity: 1; }
+
+.hero {
+  text-align: center;
+  padding: 3.5rem 1rem 2.5rem;
+}
+
+.hero .eyebrow {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  color: var(--navy);
+  margin: 0.5rem 0;
+  line-height: 1.15;
+}
+
+.hero p {
+  max-width: 34rem;
+  margin: 0 auto;
+  color: var(--muted);
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0 1rem 3rem;
+}
+
+section { margin: 2rem 0 3rem; }
+
+h2 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 2rem;
+  color: var(--navy);
+  margin: 0 0 0.75rem;
+  border-bottom: 2px solid var(--gold);
+  padding-bottom: 0.3rem;
+}
+
+figure.photo {
+  margin: 0;
+  background: var(--white);
+  border: 2px dashed #d8cdb9;
+  border-radius: var(--radius);
+  min-height: 16rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+figure.photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+figure.photo:has(img) { border-style: solid; border-color: transparent; }
+
+figure.photo figcaption {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--muted);
+  text-align: center;
+  padding: 0.75rem 1rem;
+}
+
+.more a { font-weight: 700; text-decoration: none; }
+
+.signoff {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.35rem;
+  color: var(--navy);
+}
+
+footer.site {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  padding: 2rem 1rem;
+  border-top: 1px solid #e6dfd3;
+}
