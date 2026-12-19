@@ -98,24 +98,21 @@ h2 {
 }
 
 figure.photo {
-  margin: 0;
+  margin: 1.75rem 0;
   background: var(--white);
-  border: 2px dashed #d8cdb9;
   border-radius: var(--radius);
-  min-height: 16rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
   overflow: hidden;
+  box-shadow: 0 2px 12px rgba(31, 46, 77, 0.08);
 }
 
 figure.photo img {
   display: block;
   width: 100%;
   height: auto;
+  max-height: 34rem;
+  object-fit: contain;
+  background: var(--white);
 }
-
-figure.photo:has(img) { border-style: solid; border-color: transparent; }
 
 figure.photo figcaption {
   font-family: var(--serif);
@@ -123,7 +120,8 @@ figure.photo figcaption {
   font-size: 1.1rem;
   color: var(--muted);
   text-align: center;
-  padding: 0.75rem 1rem;
+  padding: 0.6rem 1rem 0.8rem;
+  margin: 0;
 }
 
 .more a { font-weight: 700; text-decoration: none; }
